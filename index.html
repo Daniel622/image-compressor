@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photo Compressor - Under 5MB</title>
+    <!-- Use Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/image-compressor/assets/index-C25k_WNA.js"></script>
+    <link rel="stylesheet" crossorigin href="/image-compressor/assets/index-CdbqhChr.css">
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h1>Image Compressor</h1>
+        <p>Compress your photos to under 5MB instantly in your browser.</p>
+      </header>
+
+      <main>
+        <div id="drop-zone" class="drop-zone">
+          <div class="drop-zone-content">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="upload-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+            <p>Drag and drop an image here</p>
+            <span>or</span>
+            <button id="browse-btn" class="btn primary">Browse Files</button>
+            <input type="file" id="file-input" accept="image/*" style="display: none;" />
+          </div>
+        </div>
+
+        <div id="loading" class="hidden">
+          <div class="spinner"></div>
+          <p>Compressing...</p>
+        </div>
+
+        <div id="result-container" class="hidden">
+          <div class="result-card">
+            <h2>Original Image</h2>
+            <div class="image-preview" id="original-preview"></div>
+            <div class="stats">
+              <span class="size-label">Size:</span>
+              <span id="original-size" class="size-value">0 MB</span>
+            </div>
+          </div>
+
+          <div class="result-card compressed">
+            <h2>Compressed Image</h2>
+            <div class="image-preview" id="compressed-preview"></div>
+            <div class="stats">
+              <span class="size-label">Size:</span>
+              <span id="compressed-size" class="size-value">0 MB</span>
+            </div>
+            <div class="actions">
+              <a id="download-link" class="btn success" download="compressed_image.jpg">Download Image</a>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <p>Your images are processed securely on your device. No data is uploaded to any server.</p>
+      </footer>
+    </div>
+  </body>
+</html>
